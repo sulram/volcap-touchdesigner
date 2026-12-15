@@ -1,0 +1,5 @@
+# TouchDesigner backups and crash files
+Backup/
+*.[0-9]*.toe
+*.dmp
+CrashAutoSave.*
