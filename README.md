@@ -132,7 +132,8 @@ Measured with a 3840x3840 texture, on captures of 377 and 2,772 frames.
 | v2 mesh, lit or unlit | 60 fps |
 | v2 point cloud, up to 200,000 points | 60 fps |
 | v2 point cloud, 1,000,000 points | about 45-50 fps |
-| v3, Resolution 512 (262,144 points), lit, with Noise POP | 60 fps |
+| v3, Resolution 512 (262,144 points), lit, no noise or noise on every point | 60 fps |
+| v3, Resolution 512, lit, noise on 20% of the points | 42-61 fps (varied between runs) |
 | v3, Resolution 1024 (1,048,576 points) | about 35-50 fps |
 
 ## Limitations
